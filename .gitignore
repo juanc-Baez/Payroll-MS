@@ -1,3 +1,11 @@
+# Archivos sensibles y de entorno
+.env
+*.env
+application-local.properties
+secrets.json
+*.secret
+*.key
+*.pem
 HELP.md
 target/
 !.mvn/wrapper/maven-wrapper.jar
@@ -31,3 +39,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Documentación y archivos de tutorial
+TESTING.md
+ARCHITECTURE.md

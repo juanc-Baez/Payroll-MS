@@ -33,14 +33,14 @@ public class NominaController {
 
     @Operation(summary = "Generar nómina", description = "Genera una nueva nómina para todos los empleados activos del sistema")
     @ApiResponses(value = {
-        @ApiResponse(responseCode = "200", description = "Nómina generada exitosamente"),
+        @ApiResponse(responseCode = "201", description = "Nómina generada exitosamente"),
         @ApiResponse(responseCode = "500", description = "Error interno del servidor al generar la nómina")
     })
     @PreAuthorize("hasRole('ADMIN') or hasRole('HR')")
     @PostMapping(value = "/generar")
     public ResponseEntity<Nomina> generarNomina() {
         Nomina nomina = nominaService.generarNomina();
-        return ResponseEntity.ok(nomina);
+        return ResponseEntity.status(201).body(nomina);
     }
 
     @Operation(summary = "Descargar nómina en PDF", description = "Genera y descarga la nómina en formato PDF")
