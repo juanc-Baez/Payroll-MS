@@ -40,6 +40,6 @@ build/
 ### VS Code ###
 .vscode/
 
-# Documentación y archivos de tutorial
+# Documentación y archivos 
 TESTING.md
 ARCHITECTURE.md
