@@ -16,7 +16,7 @@
 
 ## 🛠️ Stack Tecnológico
 
-- **Backend:** Java 21 (LTS), Spring Boot 3.5.0
+- **Backend:** Java 25 (LTS), Spring Boot 3.5.0
 - **Seguridad:** Spring Security + JWT (JJWT 0.12.6)
 - **Base de datos:** MySQL 8.0 (desarrollo) / H2 (tests)
 - **ORM:** Spring Data JPA / Hibernate
@@ -116,7 +116,7 @@ jwt.secret-key=${JWT_SECRET_KEY:defaultSecretKeyForDevelopment}
 ## 🚀 Instalación y Ejecución
 
 ### Prerrequisitos
-- Java 21 (LTS)
+- Java 25 (LTS)
 - Maven 3.8+
 - MySQL 8.0+ (o usa H2 en memoria)
 
